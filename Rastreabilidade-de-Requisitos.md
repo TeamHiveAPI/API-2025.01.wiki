@@ -26,5 +26,5 @@ Esse formato garante rastreabilidade clara entre as funcionalidades implementada
 O fluxo de rastreamento funciona de trás para frente, partindo do código desenvolvido. Começa no commit, onde o desenvolvedor usa o código da atividade do Jira na branch. A partir desse código, é possível localizar a tarefa no Jira, que contém o ID do Sprint Backlog. Esse ID leva ao item correspondente no Product Backlog, que por fim está ligado ao Requisito Funcional. Com isso, conseguimos rastrear todo o caminho do que foi desenvolvido até o requisito que originou a demanda.
 
 
-
+![req track fluxo](https://imgur.com/a/0YqFZph)
 
