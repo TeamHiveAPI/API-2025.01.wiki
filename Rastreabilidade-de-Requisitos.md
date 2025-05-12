@@ -11,34 +11,34 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 
 | **ID**     | **Descrição**                                                                                                          | **Estimativa de Esforço** | **Estimativa de Dificuldade** | **Product Backlog ID**  |
 |------------|------------------------------------------------------------------------------------------------------------------------|---------------------------|-------------------------------|-------------------------|
-| **SB1-01** | Implementar CRUD de estações meteorológicas (back)                                                                     | 10 horas                  | Alta                          | 1                       |
-| **SB1-02** | Implementar CRUD de estações meteorológicas (front)                                                                    | 10 horas                  | Alta                          | 1                       |
-| **SB1-03** | Implementar CRUD de parâmetros meteorológicos (back)                                                                   | 12 horas                  | Alta                          | 2                       |
-| **SB1-04** | Implementar CRUD de sensores meteorológicos (front)                                                                    | 10 horas                  | Alta                          | 2                       |
-| **SB1-05** | Implementar CRUD de alertas (back)                                                                                     | 9 horas                   | Alta                          | 3                       |
-| **SB1-06** | Implementar CRUD de alertas (front)                                                                                    | 9 horas                   | Alta                          | 3                       |
-| **SB1-07** | Implementar CRUD de usuários (back)                                                                                    | 10 horas                  | Alta                          | 4                       |
-| **SB1-08** | Implementar CRUD de usuários (front)                                                                                   | 10 horas                  | Alta                          | 4                       |
-| **SB2-01** | Configurar o broker Mosquitto para simular o envio de dados das estações meteorológicas via MQTT.                      | 4 horas                   | Baixa                        | 5                       |
-| **SB2-02** | Criar scripts em Python para gerar e enviar dados falsos (ex.: temperatura, umidade) via MQTT.                         | 6 horas                   | Média                        | 5                       |
-| **SB2-03** | Implementar a lógica no backend para receber e processar os dados enviados via MQTT.                                   | 12 horas                  | Alta                         | 5, 6                    |
-| **SB2-04** | Armazenar os dados processados no banco de dados, associando-os à estação e ao parâmetro.                              | 8 horas                   | Média                        | 7                       |
-| **SB2-05** | Criar endpoints da API para consulta de dados em tempo real e históricos.                                              | 10 horas                  | Alta                         | 6                       |
-| **SB2-06** | Desenvolver o dashboard front-end para visualização de dados em tempo real, com gráficos atualizados via WebSocket.    | 10 horas                  | Alta                         | 8                       |
-| **SB2-07** | Desenvolver o dashboard front-end para visualização de histórico de dados, com filtros por data, estação e parâmetro.  | 8 horas                   | Média                        | 9                       |
-| **SB2-08** | Implementar a lógica para verificar periodicamente as condições de alerta (ex.: temperatura > 35°C).                   | 8 horas                   | Média                        | 11                      |
-| **SB2-09** | Implementar o disparo de notificações (e-mail ou SMS) quando uma condição de alerta for atingida.                      | 10 horas                  | Alta                         | 10, 12                  |
-| **SB2-10** | Implementar autenticação no sistema para controlar o acesso às funcionalidades administrativas e públicas.             | 12 horas                  | Alta                         | 15, 16                  |
-| **SB2-11** | Integrar métricas estatísticas nos dashboards (ex.: médias, tendências).                                               | 8 horas                   | Alta                         | 13                      |
-| **SB2-12** | Desenvolver pelo menos três relatórios distintos (ex.: resumo diário, análise mensal, alertas disparados).             | 10 horas                  | Alta                         | 14                      |
-| **SB2-13** | Adicionar um mapa no dashboard front-end para exibir a localização da estação quando houver um alerta ativo.           | 6 horas                   | Média                        | 8                       |
-| **SB3-01** | Implementar o datalogger para coletar dados dos sensores a cada 10 minutos e enviá-los ao servidor.                    | 10 horas                  | Alta                          | 17                        |
-| **SB3-02** | Desenvolver a lógica para enviar os dados coletados pelo datalogger ao servidor a cada 10 minutos via MQTT pelo broker Mosquitto. | 10 horas       | Alta                          | 18                        |
-| **SB3-03** | Montar fisicamente a estação meteorológica, garantindo a integração e o funcionamento de todos os sensores.            | 12 horas                  | Alta                          | 19 & 20                   |
-| **SB3-04** | Testar e calibrar a estação meteorológica para garantir a precisão dos dados dentro de ±2% de erro.                    | 10 horas                  | Alta                          | 21                        |
-| **SB3-05** | Desenvolver o guia educativo no portal, explicando os parâmetros meteorológicos (ex.: temperatura, umidade).           | 8 horas                   | Média                         | 22                        |
-| **SB3-06** | Incluir explicações de conceitos matemáticos (ex.: média, desvio padrão) no guia educativo.                            | 6 horas                    | Média                         | 23                         |
-| **SB3-07** | Criar uma interface intuitiva no portal para navegação do tutorial educativo, acessível a usuários públicos.           | 8 horas                   | Média                         | 24                        |
+| **SB1-01** | Implementar CRUD de estações meteorológicas (back)                                                                     | 10 horas                  | Alta                          | PB1                       |
+| **SB1-02** | Implementar CRUD de estações meteorológicas (front)                                                                    | 10 horas                  | Alta                          | PB1                       |
+| **SB1-03** | Implementar CRUD de parâmetros meteorológicos (back)                                                                   | 12 horas                  | Alta                          | PB2                       |
+| **SB1-04** | Implementar CRUD de sensores meteorológicos (front)                                                                    | 10 horas                  | Alta                          | PB2                       |
+| **SB1-05** | Implementar CRUD de alertas (back)                                                                                     | 9 horas                   | Alta                          | PB3                       |
+| **SB1-06** | Implementar CRUD de alertas (front)                                                                                    | 9 horas                   | Alta                          | PB3                       |
+| **SB1-07** | Implementar CRUD de usuários (back)                                                                                    | 10 horas                  | Alta                          | PB4                       |
+| **SB1-08** | Implementar CRUD de usuários (front)                                                                                   | 10 horas                  | Alta                          | PB4                       |
+| **SB2-01** | Configurar o broker Mosquitto para simular o envio de dados das estações meteorológicas via MQTT.                      | 4 horas                   | Baixa                        | PB5                       |
+| **SB2-02** | Criar scripts em Python para gerar e enviar dados falsos (ex.: temperatura, umidade) via MQTT.                         | 6 horas                   | Média                        | PB5                       |
+| **SB2-03** | Implementar a lógica no backend para receber e processar os dados enviados via MQTT.                                   | 12 horas                  | Alta                         | PB5, PB6                    |
+| **SB2-04** | Armazenar os dados processados no banco de dados, associando-os à estação e ao parâmetro.                              | 8 horas                   | Média                        | PB7                       |
+| **SB2-05** | Criar endpoints da API para consulta de dados em tempo real e históricos.                                              | 10 horas                  | Alta                         | PB6                       |
+| **SB2-06** | Desenvolver o dashboard front-end para visualização de dados em tempo real, com gráficos atualizados via WebSocket.    | 10 horas                  | Alta                         | PB8                       |
+| **SB2-07** | Desenvolver o dashboard front-end para visualização de histórico de dados, com filtros por data, estação e parâmetro.  | 8 horas                   | Média                        | PB9                       |
+| **SB2-08** | Implementar a lógica para verificar periodicamente as condições de alerta (ex.: temperatura > 35°C).                   | 8 horas                   | Média                        | PB11                      |
+| **SB2-09** | Implementar o disparo de notificações (e-mail ou SMS) quando uma condição de alerta for atingida.                      | 10 horas                  | Alta                         | PB10, PB12                  |
+| **SB2-10** | Implementar autenticação no sistema para controlar o acesso às funcionalidades administrativas e públicas.             | 12 horas                  | Alta                         | PB15, PB16                  |
+| **SB2-11** | Integrar métricas estatísticas nos dashboards (ex.: médias, tendências).                                               | 8 horas                   | Alta                         | PB13                      |
+| **SB2-12** | Desenvolver pelo menos três relatórios distintos (ex.: resumo diário, análise mensal, alertas disparados).             | 10 horas                  | Alta                         | PB14                      |
+| **SB2-13** | Adicionar um mapa no dashboard front-end para exibir a localização da estação quando houver um alerta ativo.           | 6 horas                   | Média                        | PB8                       |
+| **SB3-01** | Implementar o datalogger para coletar dados dos sensores a cada 10 minutos e enviá-los ao servidor.                    | 10 horas                  | Alta                          | PB17                        |
+| **SB3-02** | Desenvolver a lógica para enviar os dados coletados pelo datalogger ao servidor a cada 10 minutos via MQTT pelo broker Mosquitto. | 10 horas       | Alta                          | PB18                        |
+| **SB3-03** | Montar fisicamente a estação meteorológica, garantindo a integração e o funcionamento de todos os sensores.            | 12 horas                  | Alta                          | PB19 & PB20                   |
+| **SB3-04** | Testar e calibrar a estação meteorológica para garantir a precisão dos dados dentro de ±2% de erro.                    | 10 horas                  | Alta                          | PB21                        |
+| **SB3-05** | Desenvolver o guia educativo no portal, explicando os parâmetros meteorológicos (ex.: temperatura, umidade).           | 8 horas                   | Média                         | PB22                        |
+| **SB3-06** | Incluir explicações de conceitos matemáticos (ex.: média, desvio padrão) no guia educativo.                            | 6 horas                    | Média                         | PB23                         |
+| **SB3-07** | Criar uma interface intuitiva no portal para navegação do tutorial educativo, acessível a usuários públicos.           | 8 horas                   | Média                         | PB24                        |
 
 <br>
 
@@ -59,30 +59,30 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 
 | **ID** | **Descrição da Funcionalidade**                                          | **Requisito Relacionado** | **Sprint**   | **Status**   |
 |--------|--------------------------------------------------------------------------|---------------------------|--------------|--------------|
-| 1      | Implementar CRUD de estações meteorológicas                              | RF01                      | Sprint 01    | Concluído    |
-| 2      | Implementar CRUD de parâmetros meteorológicos                            | RF02                      | Sprint 01    | Concluído    |
-| 3      | Implementar CRUD de alertas                                              | RF03                      | Sprint 01    | Concluído    |
-| 4      | Implementar CRUD de usuários                                             | RF04                      | Sprint 01    | Concluído    |
-| 5      | Desenvolver recepção de dados das estações meteorológicas                | RF05                      | Sprint 02    | Concluído    |
-| 6      | Implementar processamento dos dados recebidos                            | RF06                      | Sprint 02    | Concluído    |
-| 7      | Armazenar os dados processados no banco de dados                         | RF07                      | Sprint 02    | Concluído    |
-| 8      | Criar dashboard interativo para visualização de dados em tempo real      | RF08                      | Sprint 02    | Concluído    |
-| 9      | Criar dashboard interativo para visualização de histórico de dados       | RF09                      | Sprint 02    | Concluído    |
-| 10     | Implementar geração automática de notificações                           | RF10                      | Sprint 02    | Concluído    |
-| 11     | Definir condições para disparo de alertas                                | RF11                      | Sprint 02    | Concluído    |
-| 12     | Implementar notificação de usuários sobre os alertas                     | RF12                      | Sprint 02    | Concluído    |
-| 13     | Integrar conceitos estatísticos nos dashboards                           | RF23                      | Sprint 02    | Concluído    |
-| 14     | Criar pelo menos três relatórios distintos com insights                  | RF24                      | Sprint 02    | Concluído    |
-| 15     | Implementar controle de acesso para administradores                      | RF21                      | Sprint 02    | Concluído    |
-| 16     | Implementar controle de acesso para usuários públicos                    | RF22                      | Sprint 02    | Concluído    |
-| 17     | Desenvolver um datalogger para coleta de dados                           | RF13                      | Sprint 03    | Pendente     |
-| 18     | Enviar os dados coletados pelo datalogger para o servidor                | RF14                      | Sprint 03    | Pendente     |
-| 19     | Selecionar componentes para montagem da estação meteorológica            | RF15                      | Sprint 03    | Pendente     |
-| 20     | Montar fisicamente a estação meteorológica                               | RF16                      | Sprint 03    | Pendente     |
-| 21     | Testar e calibrar a estação meteorológica                                | RF17                      | Sprint 03    | Pendente     |
-| 22     | Criar guia explicativo sobre os parâmetros meteorológicos                | RF18                      | Sprint 03    | Pendente     |
-| 23     | Incluir conceitos matemáticos no guia educativo                          | RF19                      | Sprint 03    | Pendente     |
-| 24     | Disponibilizar o tutorial educativo no portal do sistema                 | RF20                      | Sprint 03    | Pendente     |
+| PB1      | Implementar CRUD de estações meteorológicas                              | RF01                      | Sprint 01    | Concluído    |
+| PB2      | Implementar CRUD de parâmetros meteorológicos                            | RF02                      | Sprint 01    | Concluído    |
+| PB3      | Implementar CRUD de alertas                                              | RF03                      | Sprint 01    | Concluído    |
+| PB4      | Implementar CRUD de usuários                                             | RF04                      | Sprint 01    | Concluído    |
+| PB5      | Desenvolver recepção de dados das estações meteorológicas                | RF05                      | Sprint 02    | Concluído    |
+| PB6      | Implementar processamento dos dados recebidos                            | RF06                      | Sprint 02    | Concluído    |
+| PB7      | Armazenar os dados processados no banco de dados                         | RF07                      | Sprint 02    | Concluído    |
+| PB8      | Criar dashboard interativo para visualização de dados em tempo real      | RF08                      | Sprint 02    | Concluído    |
+| PB9      | Criar dashboard interativo para visualização de histórico de dados       | RF09                      | Sprint 02    | Concluído    |
+| PB10     | Implementar geração automática de notificações                           | RF10                      | Sprint 02    | Concluído    |
+| PB11     | Definir condições para disparo de alertas                                | RF11                      | Sprint 02    | Concluído    |
+| PB12     | Implementar notificação de usuários sobre os alertas                     | RF12                      | Sprint 02    | Concluído    |
+| PB13     | Integrar conceitos estatísticos nos dashboards                           | RF23                      | Sprint 02    | Concluído    |
+| PB14     | Criar pelo menos três relatórios distintos com insights                  | RF24                      | Sprint 02    | Concluído    |
+| PB15     | Implementar controle de acesso para administradores                      | RF21                      | Sprint 02    | Concluído    |
+| PB16     | Implementar controle de acesso para usuários públicos                    | RF22                      | Sprint 02    | Concluído    |
+| PB17     | Desenvolver um datalogger para coleta de dados                           | RF13                      | Sprint 03    | Pendente     |
+| PB18     | Enviar os dados coletados pelo datalogger para o servidor                | RF14                      | Sprint 03    | Pendente     |
+| PB19     | Selecionar componentes para montagem da estação meteorológica            | RF15                      | Sprint 03    | Pendente     |
+| PB20     | Montar fisicamente a estação meteorológica                               | RF16                      | Sprint 03    | Pendente     |
+| PB21     | Testar e calibrar a estação meteorológica                                | RF17                      | Sprint 03    | Pendente     |
+| PB22     | Criar guia explicativo sobre os parâmetros meteorológicos                | RF18                      | Sprint 03    | Pendente     |
+| PB23     | Incluir conceitos matemáticos no guia educativo                          | RF19                      | Sprint 03    | Pendente     |
+| PB24     | Disponibilizar o tutorial educativo no portal do sistema                 | RF20                      | Sprint 03    | Pendente     |
 
 
 # Requisitos Funcionais
