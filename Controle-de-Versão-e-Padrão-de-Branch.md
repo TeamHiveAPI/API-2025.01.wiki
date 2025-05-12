@@ -1,6 +1,4 @@
-# Controle de Versão e Padrão de Branch
-
-## Contorle de Versão
+# Contorle de Versão
 
 **Para identificar e organizar as versões do projeto, utilizamos o padrão de versionamento x.y.z, onde:**
 
@@ -14,7 +12,7 @@ _Esse modelo facilita o acompanhamento da evolução do sistema e garante clarez
 
 ----
 
-## Padrão de Branch
+# Padrão de Branch
 
 O controle de versão do projeto é feito utilizando o sistema Git, adotando um fluxo baseado no modelo GitFlow, adaptado às necessidades e práticas da equipe. 
 
