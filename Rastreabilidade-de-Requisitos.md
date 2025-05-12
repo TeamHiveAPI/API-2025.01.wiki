@@ -1,12 +1,10 @@
-# Rastreamento de Requisitos
-
 No projeto, o rastreamento de requisitos é realizado por meio de tabelas estruturadas que facilitam a organização e o vínculo entre os elementos do backlog, as sprints, os requisitos definidos e o desenvolvimento.
 Abaixo estão as tabelas utilizadas, e suas colunas:
 
 
-## Sprint Backlog
+# Sprint Backlog
 
-### Objetivo das Sprints
+## Objetivo das Sprints
 
 Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenamento e envio de dados, montar e calibrar a estação meteorológica física, e implementar o guia educativo no portal para promover educação ambiental e conceitos matemáticos.
 
@@ -55,7 +53,7 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 - **Foco**: Concluir os requisitos de hardware (estação física) e educacionais (guia), além de implementar o datalogger para suportar a coleta de dados em cenários reais.
 
 
-## Product Backlog
+# Product Backlog
 
 **Planejamento das funcionalidades a serem desenvolvidas ao longo das sprints, com status atualizado.**
 
@@ -87,7 +85,7 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 | 24     | Disponibilizar o tutorial educativo no portal do sistema                 | RF20                      | Sprint 03    | Pendente     |
 
 
-## Requisitos Funcionais
+# Requisitos Funcionais
 
 **Funcionalidades que o sistema deve oferecer para atender aos objetivos do projeto.**
 
@@ -120,7 +118,7 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 | **RF24** | O sistema deve gerar pelo menos três tipos de relatórios (resumo diário, análise mensal e alertas disparados), exportáveis em PDF ou Excel. | Média 🛠️       |
 
 
-## Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 **Qualidades e restrições que garantem a excelência e usabilidade do sistema.**
 
@@ -139,7 +137,7 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 | **RNF11** | O deploy automático deve garantir zero downtime, usando estratégias como blue-green deployment ou rolling updates. | Alta 🚀        |
 
 
-## User Story
+# User Story
 
 **Histórias de usuário definidas para as funcionalidades do sistema.**
 
@@ -186,7 +184,7 @@ Desenvolver funcionalidades relacionadas ao datalogger para coleta, armazenament
 **Esse formato garante rastreabilidade clara entre as funcionalidades implementadas e os requisitos do projeto, além de manter o alinhamento com as boas práticas de DevOps e metodologias ágeis.**
 
 
-## Fluxo na prática
+# Fluxo na prática
 
 O fluxo de rastreamento funciona de trás para frente, partindo do código desenvolvido. Começa no commit, onde o desenvolvedor usa o código da atividade do Jira na branch. A partir desse código, é possível localizar a tarefa no Jira, que contém o ID do Sprint Backlog. 
 
