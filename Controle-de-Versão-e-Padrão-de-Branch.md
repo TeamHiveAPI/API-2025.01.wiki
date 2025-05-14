@@ -1,4 +1,4 @@
-# Contorle de Versão
+# Controle de Versão
 
 **Para identificar e organizar as versões do projeto, utilizamos o padrão de versionamento x.y.z, onde:**
 
