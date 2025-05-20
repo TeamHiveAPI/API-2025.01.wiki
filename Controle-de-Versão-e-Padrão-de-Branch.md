@@ -8,6 +8,8 @@
 
 * z representa o número da compilação ou correções menores.
 
+_Preferimos defini# r a versão principal (x) por Sprints, ou seja, a cada Sprint, a versão aumenta_
+
 _Esse modelo facilita o acompanhamento da evolução do sistema e garante clareza sobre o nível de alteração em cada nova versão liberada._
 
 ----
