@@ -18,7 +18,7 @@
 
 ## Fluxo de Documentação
 
-# 📚 Fluxo de Documentação Profissional
+# 📚 Fluxo de Documentação
 
 Este documento define o fluxo, organização e responsabilidades para a documentação do projeto, visando clareza, rastreabilidade e facilidade de manutenção.
 
