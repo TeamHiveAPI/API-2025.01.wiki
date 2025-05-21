@@ -2,41 +2,40 @@
 
 ## 📌 Índice
 
-1. [Guia de Instalação Geral](#-guia-de-instalação-geral---api-estação-meteorológica)
-   - [Sobre o Projeto](#-sobre-o-projeto)
-   - [Pré-requisitos](#-pré-requisitos)
-   - [Instalação do Backend](#-instalação-do-backend)
-     - [Clonar Repositório](#1-clonar-o-repositório-backend)
+1. [Guia de Instalação Geral](#guia-de-instalação-geral---api-estacao-meteorologica)
+   - [Sobre o Projeto](#sobre-o-projeto)
+   - [Pré-requisitos](#pré-requisitos)
+   - [Instalação do Backend](#instalação-do-backend)
+     - [Clonar Repositório](#1-clonar-o-repositorio-backend)
      - [Ambiente Virtual](#2-configurar-ambiente-virtual)
      - [Dependências](#3-instalar-dependências)
      - [Banco de Dados](#4-configurar-o-banco-de-dados)
-     - [Variáveis de Ambiente](#5-variáveis-de-ambiente)
+     - [Variáveis de Ambiente](#5-variaveis-de-ambiente)
      - [Execução](#6-rodar-o-backend)
-   - [Instalação do Frontend](#-instalação-do-frontend)
-     - [Clonar Repositório](#1-clonar-o-repositório-frontend)
-     - [Dependências](#2-instalar-dependências)
+   - [Instalação do Frontend](#instalação-do-frontend)
+     - [Clonar Repositório](#1-clonar-o-repositorio-frontend)
+     - [Dependências](#2-instalar-dependências-1)
      - [Execução](#3-rodar-o-frontend)
-   - [Observações](#-observações)
+   - [Observações](#observações)
 
-2. [Arquitetura do Sistema](#-arquitetura-do-sistema)
-   - [Visão Geral](#-visão-geral)
-   - [Fluxo de Dados](#-fluxo-de-dados)
-   - [Diagrama de Arquitetura](#-diagrama-de-arquitetura-ascii)
-   - [Componentes](#-descrição-dos-componentes)
-   - [Segurança](#-segurança)
+2. [Arquitetura do Sistema](#arquitetura)
+   - [Visão Geral](#visão-geral)
+   - [Fluxo de Dados](#fluxo-de-dados)
+   - [Diagrama de Arquitetura](#diagrama-de-arquitetura-ascii)
+   - [Componentes](#descrição-dos-componentes)
+   - [Segurança](#segurança)
 
-3. [API Backend](#-api-estação-meteorológica)
-   - [Endpoints](#-endpoints-principais)
+3. [API Backend](#rotas-do-backend-da-api)
+   - [Endpoints](#2️⃣-endpoints-principais)
      - [Estaçōes Meteorológicas](#21-estaçōes-meteorológicas)
      - [Parâmetros/Sensores](#22-parâmetrossensores)
      - [Medições](#23-medições)
      - [Sistema de Alertas](#24-sistema-de-alertas)
      - [Autenticação](#25-autenticação)
    - [Modelos de Dados](#modelos-completos)
-   - [Exemplos Práticos](#-exemplos-práticos)
+   - [Exemplos Práticos](#5️⃣-exemplos-práticos)
 
 ---
-
 
 # 🌦️ Guia de Instalação Geral - API Estação Meteorológica
 
@@ -68,7 +67,7 @@ Antes de começar, instale:
 
 ## 🚀 Instalação do Backend
 
-### 1. Clonar o Repositório Backend
+### 1. Clonar o Repositorio Backend
 
 ```bash
 cd Desktop
@@ -104,7 +103,7 @@ pip install fastapi uvicorn sqlalchemy psycopg2-binary
   ```
   *(Ajuste usuário, senha, host e porta conforme sua configuração.)*
 
-### 5. Variáveis de Ambiente
+### 5. Variaveis de Ambiente
 
 ```bash
 cp .env.sample .env
@@ -122,7 +121,7 @@ uvicorn main:app --reload
 
 ## 🚀 Instalação do Frontend
 
-### 1. Clonar o Repositório Frontend
+### 1. Clonar o Repositorio Frontend
 
 ```bash
 cd Desktop
@@ -518,6 +517,4 @@ API RESTful para gerenciamento de estações meteorológicas com:
   ```
 
 ---
-
-
 
