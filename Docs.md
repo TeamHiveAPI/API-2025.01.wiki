@@ -2,7 +2,7 @@
 
 ## 📌 Índice
 
-1. [Guia de Instalação Geral](#guia-de-instalação-geral---api-estacao-meteorologica)
+1. [Guia de Instalação](#guia-de-instalação)
    - [Sobre o Projeto](#sobre-o-projeto)
    - [Pré-requisitos](#pré-requisitos)
    - [Instalação do Backend](#instalação-do-backend)
@@ -18,14 +18,14 @@
      - [Execução](#3-rodar-o-frontend)
    - [Observações](#observações)
 
-2. [Arquitetura do Sistema](#arquitetura)
+2. [Arquitetura](#arquitetura)
    - [Visão Geral](#visão-geral)
    - [Fluxo de Dados](#fluxo-de-dados)
    - [Diagrama de Arquitetura](#diagrama-de-arquitetura-ascii)
    - [Componentes](#descrição-dos-componentes)
    - [Segurança](#segurança)
 
-3. [API Backend](#rotas-do-backend-da-api)
+3. [Rotas do Backend](#rotas-do-backend)
    - [Endpoints](#2️⃣-endpoints-principais)
      - [Estaçōes Meteorológicas](#21-estaçōes-meteorológicas)
      - [Parâmetros/Sensores](#22-parâmetrossensores)
@@ -37,7 +37,7 @@
 
 ---
 
-# 🌦️ Guia de Instalação Geral - API Estação Meteorológica
+## Guia de Instalação
 
 Este guia reúne os passos para instalar e rodar **tanto o backend quanto o frontend** do projeto Estação Meteorológica da equipe **TeamHiveAPI**.
 
@@ -279,7 +279,7 @@ O sistema é composto por quatro grandes blocos:
 ---
 
 
-# Rotas do backend da api
+## Rotas do Backend
 
 # 🌦️ API Estação Meteorológica
 
