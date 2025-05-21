@@ -2,14 +2,30 @@
 
 ## 📌 Índice
 
-1. [Arquitetura do Sistema](#-arquitetura-do-sistema)
+1. [Guia de Instalação Geral](#-guia-de-instalação-geral---api-estação-meteorológica)
+   - [Sobre o Projeto](#-sobre-o-projeto)
+   - [Pré-requisitos](#-pré-requisitos)
+   - [Instalação do Backend](#-instalação-do-backend)
+     - [Clonar Repositório](#1-clonar-o-repositório-backend)
+     - [Ambiente Virtual](#2-configurar-ambiente-virtual)
+     - [Dependências](#3-instalar-dependências)
+     - [Banco de Dados](#4-configurar-o-banco-de-dados)
+     - [Variáveis de Ambiente](#5-variáveis-de-ambiente)
+     - [Execução](#6-rodar-o-backend)
+   - [Instalação do Frontend](#-instalação-do-frontend)
+     - [Clonar Repositório](#1-clonar-o-repositório-frontend)
+     - [Dependências](#2-instalar-dependências)
+     - [Execução](#3-rodar-o-frontend)
+   - [Observações](#-observações)
+
+2. [Arquitetura do Sistema](#-arquitetura-do-sistema)
    - [Visão Geral](#-visão-geral)
    - [Fluxo de Dados](#-fluxo-de-dados)
    - [Diagrama de Arquitetura](#-diagrama-de-arquitetura-ascii)
    - [Componentes](#-descrição-dos-componentes)
    - [Segurança](#-segurança)
 
-2. [API Backend](#-api-estação-meteorológica)
+3. [API Backend](#-api-estação-meteorológica)
    - [Endpoints](#-endpoints-principais)
      - [Estaçōes Meteorológicas](#21-estaçōes-meteorológicas)
      - [Parâmetros/Sensores](#22-parâmetrossensores)
@@ -20,6 +36,123 @@
    - [Exemplos Práticos](#-exemplos-práticos)
 
 ---
+
+
+# 🌦️ Guia de Instalação Geral - API Estação Meteorológica
+
+Este guia reúne os passos para instalar e rodar **tanto o backend quanto o frontend** do projeto Estação Meteorológica da equipe **TeamHiveAPI**.
+
+---
+
+## 📋 Sobre o Projeto
+
+O projeto é composto por dois módulos principais:
+
+- **Backend:** API RESTful desenvolvida em Python (FastAPI) para gerenciar dados meteorológicos, usuários, alertas e integrações.
+- **Frontend:** Interface web desenvolvida em JavaScript (Vite + Chart.js) para visualização dos dados meteorológicos.
+
+---
+
+## ✅ Pré-requisitos
+
+Antes de começar, instale:
+
+- [Git](https://git-scm.com/downloads)
+- [Node.js 18+](https://nodejs.org/) (para o frontend)
+- [Python 3.8+](https://www.python.org/downloads/) (para o backend)
+- [PostgreSQL 15+](https://www.postgresql.org/download/) (para o backend)
+- [DBeaver](https://dbeaver.io/download/) ou [pgAdmin](https://www.pgadmin.org/download/) (opcional, para gerenciar o banco)
+- [VS Code](https://code.visualstudio.com/) (opcional)
+
+---
+
+## 🚀 Instalação do Backend
+
+### 1. Clonar o Repositório Backend
+
+```bash
+cd Desktop
+git clone https://github.com/TeamHiveAPI/API-2025.01-BACK.git
+cd API-2025.01-BACK
+```
+
+### 2. Configurar Ambiente Virtual
+
+```bash
+python -m venv venv
+# Ative o ambiente virtual:
+# No Windows:
+venv\Scripts\activate
+# No Linux/Mac:
+source venv/bin/activate
+```
+
+### 3. Instalar Dependências
+
+```bash
+pip install -r requirements.txt
+# Se não houver requirements.txt:
+pip install fastapi uvicorn sqlalchemy psycopg2-binary
+```
+
+### 4. Configurar o Banco de Dados
+
+- Crie um banco chamado `api` no PostgreSQL.
+- Atualize a string de conexão no arquivo `database.py`:
+  ```python
+  DATABASE_URL = "postgresql://postgres:1234@localhost:5432/api"
+  ```
+  *(Ajuste usuário, senha, host e porta conforme sua configuração.)*
+
+### 5. Variáveis de Ambiente
+
+```bash
+cp .env.sample .env
+# Edite o arquivo .env conforme necessário.
+```
+
+### 6. Rodar o Backend
+
+```bash
+uvicorn main:app --reload
+# Acesse: http://127.0.0.1:8000
+```
+
+---
+
+## 🚀 Instalação do Frontend
+
+### 1. Clonar o Repositório Frontend
+
+```bash
+cd Desktop
+git clone https://github.com/TeamHiveAPI/API-2025.01-FRONT.git
+cd API-2025.01-FRONT
+```
+
+### 2. Instalar Dependências
+
+```bash
+npm install
+```
+
+### 3. Rodar o Frontend
+
+```bash
+npm run dev
+# Acesse: http://localhost:5173
+```
+
+---
+
+## 🛠️ Observações
+
+- Certifique-se de que o backend esteja rodando antes de acessar o frontend.
+- Ajuste URLs de API no frontend se necessário.
+- Consulte os guias específicos de backend e frontend para detalhes avançados.
+
+---
+
 
 ## Arquitetura
 
