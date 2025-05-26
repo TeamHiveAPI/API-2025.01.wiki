@@ -63,16 +63,6 @@ Aplicação de commitlint
 
 ---
 
-### 📃 Automação de Build, Testes e Deploy
-
-**Como foi medido:** Revisão Humana, nota de 0 a 10
-
-**Resultado Esperado:** Garantir que o Pipeline CI/CD esteja configurado e funcionando corretamente no Github Actions.
-
-**Resultado Obtido:** Build e testes funcionam, mas deploy ainda não funciona. Nota 5/10
-
----
-
 ### 📃 Gestão Visual de Tarefas
 
 **Como foi medido:** Revisão Humana, nota de 0 a 10
