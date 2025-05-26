@@ -10,7 +10,7 @@ Este documento tem como objetivo apresentar os resultados dos indicadores escolh
 
 **Resultado Esperado:** Pelo menos 66% do código
 
-**Resultado Obtido:** X do código
+**Resultado Obtido:** N/A
 
 ---
 
