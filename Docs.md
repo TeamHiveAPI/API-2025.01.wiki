@@ -275,7 +275,7 @@ O sistema é composto por quatro grandes blocos:
   - Expõe endpoints HTTP RESTful para CRUD de estações, sensores, medições, alertas e usuários.
   - Realiza autenticação, autorização e regras de negócio.
 
-- **Frontend (Vite + Chart.js):**
+- **Frontend (React):**
   - Interface web para visualização dos dados meteorológicos.
   - Consome a API do backend para exibir dashboards, gráficos e relatórios.
 
@@ -283,9 +283,8 @@ O sistema é composto por quatro grandes blocos:
 
 ## 🔒 Segurança
 
-- **Comunicação entre frontend e backend:** via HTTPS (recomendado).
 - **Autenticação:** JWT nos endpoints protegidos da API.
-- **Controle de acesso:** Níveis de usuário (admin, operador, leitura).
+- **Controle de acesso:** Níveis de usuário (admin, usuário comum).
 
 
 ## 🗂️ Resumo Visual Simplificado
@@ -301,8 +300,7 @@ O sistema é composto por quatro grandes blocos:
 
 # 🌦️ API Estação Meteorológica
 
-**Versão:** 1.0.0
-**Última atualização:** 19/05/2025
+**Última atualização:** 18/06/2025
 
 ---
 
@@ -473,8 +471,9 @@ API RESTful para gerenciamento de estações meteorológicas com:
   `Authorization: Bearer <token>`
 - **Níveis de acesso:**
   - Admin (CRUD completo)
-  - Operador (Leitura/Escrita)
-  - Leitura (Apenas consulta)
+  - Comum (Visualização dos dashboards)
+
+
 
 ---
 
