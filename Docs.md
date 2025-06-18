@@ -171,63 +171,81 @@ O sistema é composto por quatro grandes blocos:
 3. **Banco de Dados Temporário (MongoDB)**
 4. **Banco de Dados Principal (PostgreSQL)**
 5. **Backend (API FastAPI)**
-6. **Frontend (Vite + Chart.js)**
+6. **Frontend (React)**
 
 ---
 
 ## 🔄 Fluxo de Dados
 
 1. **Coleta de Dados:**
-   A estação meteorológica (ESP32) coleta dados dos sensores (temperatura, umidade, etc).
+   A estação meteorológica (ESP32) coleta dados dos sensores (temperatura, umidade, luminosidade, chuva).
 
 2. **Envio via MQTT:**
    O ESP32 publica os dados coletados em tópicos MQTT para o broker.
 
 3. **Armazenamento Temporário (MongoDB):**
-   Um serviço/worker consome os dados do broker MQTT e armazena temporariamente no MongoDB.
+   Um serviço (Subscriber) consome os dados do broker MQTT e armazena temporariamente no MongoDB.
 
 4. **Migração para PostgreSQL:**
-   Outro serviço/worker consome os dados do MongoDB (também via MQTT) e os insere no banco de dados relacional PostgreSQL, que é o banco principal do sistema.
+   Outro serviço (mongo_to_postgres) consome os dados do MongoDB (também via MQTT) e os insere no banco de dados relacional PostgreSQL, que é o banco principal do sistema.
 
 5. **Disponibilização via API:**
    O backend (FastAPI) expõe endpoints HTTP para consulta, cadastro e gerenciamento dos dados armazenados no PostgreSQL.
 
 6. **Consumo pelo Frontend:**
-   O frontend (Vite + Chart.js) consome a API via HTTP para exibir dashboards, gráficos e informações ao usuário.
+   O frontend (React) consome a API via HTTP para exibir dashboards, gráficos e informações ao usuário.
 
 ---
 
-## 📐 Diagrama de Arquitetura (ASCII)
+## 📐 Diagrama de Arquitetura
 
 ```plaintext
-+-------------------+      MQTT      +-------------+      |      +-----------------+
-| Estação FÍSICA    |  ----------->  |  Broker     |      |      |   Frontend      |
-| (ESP32 + sensores)|                |   MQTT      |      |      | (Vite + Chart.js)|
-+-------------------+                +-------------+      |      +-----------------+
-         |                                   |           |              ^
-         |                                   v           |              |
-         |                             +-----------+      |              |
-         |                             |  MongoDB   |      |              |
-         |                             +-----------+      |              |
-         |                                   |           |              |
-         |                                   v           |              |
-         |                             +-----------+      |              |
-         |                             |  Worker    |      |              |
-         |                             | (MQTT->PG) |      |              |
-         |                             +-----------+      |              |
-         |                                   |           |              |
-         |                                   v           |              |
-         |                             +-----------+      |              |
-         |                             | PostgreSQL |<-----+--------------+
-         |                             +-----------+      |
-         |                                   ^
-         |                                   |
-         |                             +-----------+
-         |                             |  Backend  |
-         +---------------------------->| (FastAPI) |
-                                       +-----------+
-```
++------------------------------------------+
+| Estação Meteorológica: Dispositivo Físico|
+| ESP32 + Sensores                         |
++------------------------------------------+
+                     |
+                     | MQTT
+                     v
+           +-----------------------+
+           |   Broker MQTT         |
+           |     (Mosquitto)       |
+           +-----------------------+
+                     |
+                     | MQTT
+                     v
+           +-----------------------+
+           |   Service (Python)    |
+           |   Subscriber MQTT     |
+           +-----------------------+
+                     |
+                     v
+           +------------------------------+
+           | Banco de Dados Temporário    |
+           |         MongoDB              |
+           +------------------------------+
+                     |
+                     | Serviço de Conversão:
+                     | mongo-to-postgres
+                     v
+           +------------------------------+
+           | Banco de Dados Principal     |
+           |         PostgreSQL           |
+           +------------------------------+
+                     |
+                     | HTTPS
+                     v
+           +------------------------------+
+           | Backend (FastAPI)            |
+           +------------------------------+
+                     |
+                     | HTTPS
+                     v
+           +------------------------------+
+           | Frontend (React) |
+           +------------------------------+
 
+```
 ---
 
 ## 📝 Descrição dos Componentes
