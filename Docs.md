@@ -35,7 +35,7 @@
    - [Modelos de Dados](#modelos-completos)
    - [Exemplos Práticos](#5️⃣-exemplos-práticos)
 
-4. [Guia de testes de integração] (# Plano de Testes de Integração DevOps com Continuous Delivery)
+4. [Guia de testes de integração](#Guia-de-testes-de-integração)
 
 ---
 
@@ -538,7 +538,7 @@ API RESTful para gerenciamento de estações meteorológicas com:
 ---
 
 
-### Plano de Testes de Integração DevOps com Continuous Delivery
+## Guia de testes de integração
 
 ### 1. Contexto do Projeto
 
